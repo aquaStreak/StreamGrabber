@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.StreamGrabber.Amoled" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:colorBackground">@color/amoled_bg</item>
+        <item name="colorSurface">@color/amoled_bg</item>
+        <item name="colorSurfaceContainer">@color/amoled_surface</item>
+        <item name="colorOutline">@color/amoled_border</item>
+        <item name="colorOnSurface">@color/amoled_text</item>
+        <item name="colorPrimary">@color/accent_cyan</item>
+        <item name="colorOnPrimary">#001E2C</item>
+        <item name="colorSecondaryContainer">@color/accent_dark</item>
+        <item name="colorOnSecondaryContainer">@color/accent_cyan</item>
+        <item name="android:statusBarColor">@color/amoled_bg</item>
+        <item name="android:navigationBarColor">@color/amoled_bg</item>
+    </style>
+</resources>

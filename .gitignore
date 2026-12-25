@@ -1,0 +1,13 @@
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+.DS_Store
+captures/
+*.pcap
+*.pcapng
+*.mp4
+*.mkv
+*.ts
+*.m3u8
