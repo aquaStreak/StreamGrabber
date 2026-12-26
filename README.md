@@ -6,7 +6,6 @@ Minimalist AMOLED black Android utility built with Kotlin, XML, and Material 3 t
 - Parses PCAPdroid HTTP request blocks (`GET`, `Host`, `Referer`, `Origin`, `X-Requested-With`, `Accept-Language`, `User-Agent`) and raw `.m3u8` URLs
 - Live command preview, **Paste**, **Clear**, and custom output filename (`%(ext)s`)
 - Dispatches to Termux via `RUN_COMMAND` with a clipboard + Termux launch fallback if Android blocks service starts
-- Pure-black AMOLED Material 3 UI with adaptive vector launcher icon
 
 ## Setup
 1. Build and install in AndroidIDE / Android Code Studio.
