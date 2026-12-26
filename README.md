@@ -1,6 +1,6 @@
 # StreamGrabber
 
-Minimalist AMOLED black Android utility built with Kotlin, XML, and Material 3 to parse HTTP requests captured by PCAPdroid (or raw `.m3u8` URLs) and dispatch `yt-dlp` downloads to Termux via `RUN_COMMAND`.
+Android utility built with Kotlin, XML, and Material 3 to parse HTTP requests captured by PCAPdroid (or raw `.m3u8` URLs) and dispatch `yt-dlp` downloads to Termux via `RUN_COMMAND`.
 
 ## Features
 - Parses PCAPdroid HTTP request blocks (`GET`, `Host`, `Referer`, `Origin`, `X-Requested-With`, `Accept-Language`, `User-Agent`) and raw `.m3u8` URLs
